@@ -31,7 +31,6 @@ Please, respect the reserved time slots.
 * 10:00 - available, edit with repo URI and student numbers
 * 10:15 - available, edit with repo URI and student numbers
 * 10:30 - available, edit with repo URI and student numbers
-
 * 11:00 - available, edit with repo URI and student numbers
 * 11:15 - available, edit with repo URI and student numbers
 * 11:30 - available, edit with repo URI and student numbers
@@ -63,7 +62,6 @@ Please, respect the reserved time slots.
 * 20:45 - available, edit with repo URI and student numbers
 * 21:00 - available, edit with repo URI and student numbers
 * 21:15 - available, edit with repo URI and student numbers
-
 * 21:45 - available, edit with repo URI and student numbers
 * 22:00 - available, edit with repo URI and student numbers
 * 22:15 - available, edit with repo URI and student numbers
