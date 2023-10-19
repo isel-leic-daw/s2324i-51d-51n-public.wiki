@@ -34,7 +34,7 @@ Please, respect the reserved time slots.
 * 11:00 - available, edit with repo URI and student numbers
 * 11:15 - available, edit with repo URI and student numbers
 * 11:30 - available, edit with repo URI and student numbers
-* 11:45 - available, edit with repo URI and student numbers
+* 11:45 - https://github.com/isel-leic-daw/2023-daw-leic51d-11 47206, 44829, 
 * 12:00 - https://github.com/isel-leic-daw/2023-daw-leic51d-16 49983,
 
 ### Thursday, 2023-10-26
