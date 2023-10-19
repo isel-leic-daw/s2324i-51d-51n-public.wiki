@@ -57,7 +57,7 @@ Please, respect the reserved time slots.
 
 ### Thursday, 2023-10-26
 
-* 20:15 - available, edit with repo URI and student numbers
+* 20:15 - available, edit with repo URI and 45824, 45828, 45831
 * 20:30 - available, edit with repo URI and student numbers
 * 20:45 - available, edit with repo URI and student numbers
 * 21:00 - available, edit with repo URI and student numbers
