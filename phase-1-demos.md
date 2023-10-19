@@ -52,7 +52,7 @@ Please, respect the reserved time slots.
 * 18:30 - available, edit with repo URI and student numbers
 * 18:45 - available, edit with repo URI and student numbers
 * 19:00 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g15 47813 , 47279 
-* 19:15 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g08 46489, 47719, 47208
+* 19:15 - available, edit with repo URI and student numbers
 * 19:30 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51-g05 43587, 44876, 49217
 
 ### Thursday, 2023-10-26
@@ -66,5 +66,5 @@ Please, respect the reserved time slots.
 * 22:00 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g07 43590,43584,43594
 * 22:15 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g10 43567
 * 22:30 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g03 45826, 46147
-* 22:45 - available, edit with repo URI and student numbers
+* 22:45 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g08 46489, 47719, 47208
 
