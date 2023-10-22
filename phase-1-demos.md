@@ -57,6 +57,7 @@ Please, respect the reserved time slots.
 
 ### Thursday, 2023-10-26
 
+* 20:00 - https://github.com/isel-leic-daw/2023-daw-leic51n-g06 24703 46081
 * 20:15 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g01, #45824 #45828 #45831
 * 20:30 - https://github.com/isel-leic-daw/2023-daw-leic51d-15 44771, 44799, 44832
 * 20:45 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g14, 48323, 48268, 49454
