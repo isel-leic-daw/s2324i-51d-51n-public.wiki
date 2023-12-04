@@ -7,7 +7,7 @@
 * 09:30 - 09:50: available, edit with student numbers and repo URI.
 * 09:50 - 10:10: available, edit with student numbers and repo URI.
 * 10:10 - 10:30: available, edit with student numbers and repo URI.
-* 10:30 - 10:50: available, edit with student numbers and repo URI.
+* 10:30 - 10:50: 49449, 49515, 49412 - https://github.com/isel-leic-daw/2023-daw-leic51d-08
 * 11:00 - 11:20: available, edit with student numbers and repo URI.
 * 11:20 - 11:40: available, edit with student numbers and repo URI.
 * 11:40 - 12:00: available, edit with student numbers and repo URI.
@@ -35,7 +35,7 @@
 ### Thursday 21 December
 
 * 08:00 - 09:00: available, edit with student numbers and repo URI.
-* 09:00 - 10:00: available, edit with student numbers and repo URI.
+* 09:00 - 10:00: 49449, 49515, 49412 - https://github.com/isel-leic-daw/2023-daw-leic51d-08
 * 10:00 - 11:00: https://github.com/isel-leic-daw/2023-daw-leic51d-14 49428, 49513, 48666
 * 11:00 - 12:00: 49470, 49464, 49437 - https://github.com/isel-leic-daw/2023-daw-leic51d-07
 * 12:00 - 13:00: 49419, 49495 - https://github.com/isel-leic-daw/2023-daw-leic51d-02
