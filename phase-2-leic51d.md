@@ -19,7 +19,7 @@
 * 11:20 - 11:40: https://github.com/isel-leic-daw/2023-daw-leic51d-14 49428, 49513, 48666
 * 11:40 - 12:00: 49470, 49464, 49437 - https://github.com/isel-leic-daw/2023-daw-leic51d-07
 * 12:00 - 12:20: 49419, 49495 - https://github.com/isel-leic-daw/2023-daw-leic51d-02
-* 18:00 - 19:00: 49512, 49427, 49469 - https://github.com/isel-leic-daw/2023-daw-leic51d-10
+* 18:00 - 18:20: 49512, 49427, 49469 - https://github.com/isel-leic-daw/2023-daw-leic51d-10
 
 ### _Discussões_
 
