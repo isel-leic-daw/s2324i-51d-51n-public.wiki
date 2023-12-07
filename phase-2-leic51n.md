@@ -17,7 +17,7 @@
 * 21:00-21:20 - https://github.com/isel-leic-daw/2023-daw-leic51n-g06 24703 46081
 * 21:30-21:50 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g04 25918 42199
 * 21:50-22:10 - https://github.com/isel-leic-daw/2023-daw-leic51n-g10 47214 47578
-* 22:10-22:30 - available, edit with student numbers and repo URI.
+* 22:10-22:30 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g14 48268 
 * 22:30-22:50 - https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g10 43567
 
 ### Monday 18 December
