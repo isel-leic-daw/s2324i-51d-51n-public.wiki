@@ -1,0 +1,32 @@
+# LEIC51N
+
+## Presentations
+
+### Monday 11 December
+
+* 18:30-18:50 - available, edit with student numbers and repo URI.
+* 18:50-19:10 - available, edit with student numbers and repo URI.
+* 19:10-19:30 - available, edit with student numbers and repo URI.
+* 19:30-19:50 - available, edit with student numbers and repo URI.
+
+### Thursday 14 December
+
+* 20:00-20:20 - available, edit with student numbers and repo URI.
+* 20:20-20:40 - available, edit with student numbers and repo URI.
+* 20:40-21:00 - available, edit with student numbers and repo URI.
+* 21:00-21:20 - available, edit with student numbers and repo URI.
+* 21:30-21:50 - available, edit with student numbers and repo URI.
+* 21:50-22:10 - available, edit with student numbers and repo URI.
+* 22:10-22:30 - available, edit with student numbers and repo URI.
+* 22:30-22:50 - available, edit with student numbers and repo URI.
+
+### Monday 18 December
+
+* 18:30-18:50 - available, edit with student numbers and repo URI.
+* 18:50-19:10 - available, edit with student numbers and repo URI.
+* 19:10-19:30 - available, edit with student numbers and repo URI.
+* 19:30-19:50 - available, edit with student numbers and repo URI.
+
+## _Discussões_
+
+The discussion calendar will be in January.
