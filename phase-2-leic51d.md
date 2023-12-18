@@ -41,7 +41,7 @@
 ### Thursday 21 December
 
 * 08:00 - 09:00: 49149 - https://github.com/isel-leic-daw/2023-daw-leic51d-02-2
-* 09:00 - 10:00: 49449, 49515, 49412 - https://github.com/isel-leic-daw/2023-daw-leic51d-08
+* 09:00 - 10:00: 49449, 49511, 49412 - https://github.com/isel-leic-daw/2023-daw-leic51d-08
 * 10:00 - 11:00: https://github.com/isel-leic-daw/2023-daw-leic51d-14 49428, 49513, 48666
 * 11:00 - 12:00: 49470, 49464, 49437 - https://github.com/isel-leic-daw/2023-daw-leic51d-07
 * 12:00 - 13:00: 49419, 49495 - https://github.com/isel-leic-daw/2023-daw-leic51d-02
