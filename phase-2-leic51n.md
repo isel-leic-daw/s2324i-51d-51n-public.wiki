@@ -42,7 +42,7 @@
 * 18:00 - 19:00: available, edit with student numbers and repo URI.
 * 19:00 - 20:00: available, edit with student numbers and repo URI.
 * 20:00 - 21:00: available, edit with student numbers and repo URI.
-* 21:00 - 22:00: available, edit with student numbers and repo URI.
+* 21:00 - 22:00: https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g10 43567
 
 ### Saturday 6 January (remote, via Zoom)
 
