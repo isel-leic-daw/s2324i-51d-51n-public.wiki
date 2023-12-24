@@ -29,4 +29,28 @@
 
 ## _Discussões_
 
-The discussion calendar will be in January.
+
+### Wednesday 3 January (remote, via Zoom)
+
+* 18:00 - 19:00: available, edit with student numbers and repo URI.
+* 19:00 - 20:00: available, edit with student numbers and repo URI.
+* 20:00 - 21:00: available, edit with student numbers and repo URI.
+* 21:00 - 22:00: available, edit with student numbers and repo URI.
+
+### Thursday 4 January (remote, via Zoom)
+
+* 18:00 - 19:00: available, edit with student numbers and repo URI.
+* 19:00 - 20:00: available, edit with student numbers and repo URI.
+* 20:00 - 21:00: available, edit with student numbers and repo URI.
+* 21:00 - 22:00: available, edit with student numbers and repo URI.
+
+### Saturday 6 January (remote, via Zoom)
+
+* 09:00 - 10:00: available, edit with student numbers and repo URI.
+* 10:00 - 11:00: available, edit with student numbers and repo URI.
+* 11:00 - 12:00: available, edit with student numbers and repo URI.
+* 12:00 - 13:00: available, edit with student numbers and repo URI.
+* 14:00 - 15:00: available, edit with student numbers and repo URI.
+* 15:00 - 16:00: available, edit with student numbers and repo URI.
+* 16:00 - 17:00: available, edit with student numbers and repo URI.
+* 17:00 - 18:00: available, edit with student numbers and repo URI.
