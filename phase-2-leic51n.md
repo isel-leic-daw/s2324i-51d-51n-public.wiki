@@ -49,7 +49,7 @@
 * 09:00 - 10:00: https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g01 45824 45828 45831
 * 10:00 - 11:00: https://github.com/isel-leic-daw/2023-daw-leic51d-15 44771, 44799, 44832
 * 11:00 - 12:00: https://github.com/isel-leic-daw/2023-daw-leic51n-g10 47214 47578
-* 12:00 - 13:00: https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g08 47719 
+* 12:00 - 13:00: https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g08 47719 46489
 * 14:00 - 15:00: https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51n-g14 48268 48323
 * 15:00 - 16:00: https://github.com/isel-leic-daw/2023-daw-leic51n-g02 29621 40911 46974
 * 16:00 - 17:00: https://github.com/isel-leic-daw/2023-daw-leic51n-2023-daw-leic51-g05 43587 44876 49217
